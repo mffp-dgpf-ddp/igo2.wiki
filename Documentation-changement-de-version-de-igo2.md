@@ -17,22 +17,22 @@ Premièrement, il faut créer une nouvelle branche dans le dépôt  [mffp-dgpf-d
 
 **Note**: Prenez en note quels étaient les fichiers en conflits et regarder dans la branche la plus à jour si il y avait des commit important à ajouter dans les fichier qui ont été remplacé.
 
-**Note**: Seulement les fichiers du répertoire mffp-dgpf-ddp/igo2/src seront comparé entre les deux branches (car la branche master n'a pas de répertoire projects) lors du pull request, c'est pourquoi il est important de toujours garder les fichiers de mffp-dgpf-ddp/igo2/src à jour avec les fichiers de mffp-dgpf-ddp/igo2/projects/geo/src.
+**Note**: Seulement les fichiers du répertoire _mffp-dgpf-ddp/igo2/src_ seront comparé entre les deux branches (car la branche master n'a pas de répertoire projects) lors du pull request, c'est pourquoi il est important de toujours garder les fichiers de _mffp-dgpf-ddp/igo2/src_ à jour avec les fichiers de _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
-### 1.2.1 - Transfert des fichiers mergé du répertoire mffp-dgpf-ddp/igo2/src vers le répertoire mffp-dgpf-ddp/igo2/projects/geo/src.
+### 1.2.1 - Transfert des fichiers mergé du répertoire _mffp-dgpf-ddp/igo2/src_ vers le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
 Pour y arriver, vous n'avez qu'a lancer la commande:
 	`npm run geo-lib`
 
-Cette commande prends les fichiers du répertoire mffp-dgpf-ddp/igo2/src et les copies vers le répertoire mffp-dgpf-ddp/igo2/projects/geo/src.
+Cette commande prends les fichiers du répertoire _mffp-dgpf-ddp/igo2/src_ et les copies vers le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
 ### 1.2.2 - Vérification des commits
- Pour s'assurer que tout les changements que nous avions précédemment apporté sont encore présent, vérifier que les tout les commits qui ont été fait dans l'ancienne branche la plus à jour de [mffp-dgpf-ddp/igo2](https://github.com/mffp-dgpf-ddp/igo2) sont dans le répertoire mffp-dgpf-ddp/igo2/projects/geo/src.
+ Pour s'assurer que tout les changements que nous avions précédemment apporté sont encore présent, vérifier que les tout les commits qui ont été fait dans l'ancienne branche la plus à jour de [mffp-dgpf-ddp/igo2](https://github.com/mffp-dgpf-ddp/igo2) sont dans le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
 **Note**: La commande `npm run geo-lib` causera assurément des problèmes avec certains fichiers .scss au moment de build l'assemblage. Si vous ne voyez pas comment résoudre les problèmes avec les anciens commits, il s'agit seulement d'ajouter ."scss" à la fin de chacune des lignes en erreur.
 
 # 2 - Officialisation de la nouvelle version
-Après vérification du bon fonctionnement des changements apportés, vous pouvez aller changer la version officiel de l'assemblage dans mffp-dgpf-ddp/igo2/projects/geo/package.json. Le champs "version" doit correspondre à la nouvelle version de [infra-geo-ouverte/igo2](https://github.com/infra-geo-ouverte/igo2).
+Après vérification du bon fonctionnement des changements apportés, vous pouvez aller changer la version officiel de l'assemblage dans _mffp-dgpf-ddp/igo2/projects/geo/package.json_. Le champs "version" doit correspondre à la nouvelle version de [infra-geo-ouverte/igo2](https://github.com/infra-geo-ouverte/igo2).
 
 **Example**: Si la nouvelle version de [infra-geo-ouverte/igo2](https://github.com/infra-geo-ouverte/igo2) est 1.7.3 le champ "version" sera 1.7.300 pour la version initiale de notre librairie.
 
