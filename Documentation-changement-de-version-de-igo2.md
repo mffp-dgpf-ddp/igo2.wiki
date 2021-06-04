@@ -9,15 +9,15 @@ Pour obtenir les changements les plus récents du dépôt [infra-geo-ouverte/igo
 
 ## 1.1 - Merge conflicts
 
-Si il y a des merge conflits lors du pull request mentionné en ci-haut, vous n'avez qua remplacer les fichiers en conflits de la branche master de [mffp-dgpf-ddp/igo2](https://github.com/mffp-dgpf-ddp/igo2) avec ceux de [infra-geo-ouverte/igo2](https://github.com/infra-geo-ouverte/igo2). 
+Si il y a des merge conflits lors du pull request mentionné en ci-haut, vous n'avez qu'à remplacer les fichiers en conflits de la branche master de [mffp-dgpf-ddp/igo2](https://github.com/mffp-dgpf-ddp/igo2) avec ceux de [infra-geo-ouverte/igo2](https://github.com/infra-geo-ouverte/igo2). 
 
 ## 1.2 - Ajout de nos changements à la nouvelle version
 
 Premièrement, il faut créer une nouvelle branche dans le dépôt  [mffp-dgpf-ddp/igo2](https://github.com/mffp-dgpf-ddp/igo2)  à partir de la branche la plus à jour (celle avec tout nos changements). Ensuite, à partir de TortoiseGit, faire un pull de la master à partir de cette branche. Si il y a des merge conflicts, voir 1.1.
 
-**Note**: Prenez en note quels étaient les fichiers en conflits et regarder dans la branche la plus à jour si il y avait des commit important à ajouter dans les fichier qui ont été remplacé.
+**Note**: Prenez en note quels étaient les fichiers en conflits et regarder dans la branche la plus à jour si il y avait des commits importants à ajouter dans les fichiers qui ont été remplacés.
 
-**Note**: Seulement les fichiers du répertoire _mffp-dgpf-ddp/igo2/src_ seront comparé entre les deux branches (car la branche master n'a pas de répertoire projects) lors du pull request, c'est pourquoi il est important de toujours garder les fichiers de _mffp-dgpf-ddp/igo2/src_ à jour avec les fichiers de _mffp-dgpf-ddp/igo2/projects/geo/src_.
+**Note**: Seulement les fichiers du répertoire _mffp-dgpf-ddp/igo2/src_ seront comparés entre les deux branches (car la branche master n'a pas de répertoire projects) lors du pull request, c'est pourquoi il est important de toujours garder les fichiers de _mffp-dgpf-ddp/igo2/src_ à jour avec les fichiers de _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
 ### 1.2.1 - Transfert des fichiers mergé du répertoire _mffp-dgpf-ddp/igo2/src_ vers le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
@@ -27,9 +27,9 @@ Pour y arriver, vous n'avez qu'à lancer la commande:
 Cette commande prends les fichiers du répertoire _mffp-dgpf-ddp/igo2/src_ et les copies vers le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
 ### 1.2.2 - Vérification des commits
- Pour s'assurer que tout les changements que nous avions précédemment apporté sont encore présent, vérifier que les tout les commits qui ont été fait dans l'ancienne branche la plus à jour de [mffp-dgpf-ddp/igo2](https://github.com/mffp-dgpf-ddp/igo2) sont dans le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
+ Pour s'assurer que tout les changements que nous avions précédemment apportés sont encore présent, vérifier que les tout les commits qui ont été fait dans l'ancienne branche la plus à jour de [mffp-dgpf-ddp/igo2](https://github.com/mffp-dgpf-ddp/igo2) sont dans le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
-**Note**: La commande `npm run geo-lib` causera assurément des problèmes avec certains fichiers .scss au moment de build l'assemblage. Si vous ne voyez pas comment résoudre les problèmes avec les anciens commits, il s'agit seulement d'ajouter ".scss" à la fin de chacune des lignes en erreur.
+**Note**: La commande `npm run geo-lib` causera assurément des problèmes avec certains fichiers .scss au moment de build l'assemblage. Si vous ne voyez pas comment résoudre les problèmes avec les anciens commits, il s'agit seulement d'ajouter ".scss" à la fin des lignes en erreur.
 
 # 2 - Officialisation de la nouvelle version
 Après vérification du bon fonctionnement des changements apportés, vous pouvez aller changer la version officiel de l'assemblage dans _mffp-dgpf-ddp/igo2/projects/geo/package.json_. Le champs "version" doit correspondre à la nouvelle version de [infra-geo-ouverte/igo2](https://github.com/infra-geo-ouverte/igo2).
