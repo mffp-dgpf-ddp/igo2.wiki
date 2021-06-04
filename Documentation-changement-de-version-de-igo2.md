@@ -17,7 +17,7 @@ Premièrement, il faut créer une nouvelle branche dans le dépôt  [mffp-dgpf-d
 
 **Note**: Prenez en note quels étaient les fichiers en conflits et regarder dans la branche la plus à jour si il y avait des commits importants à ajouter dans les fichiers qui ont été remplacés.
 
-**Note**: Seulement les fichiers du répertoire _mffp-dgpf-ddp/igo2/src_ seront comparés entre les deux branches (car la branche master n'a pas de répertoire projects) lors du pull request, c'est pourquoi il est important de toujours garder les fichiers de _mffp-dgpf-ddp/igo2/src_ à jour avec les fichiers de _mffp-dgpf-ddp/igo2/projects/geo/src_.
+**Note**: Seulement les fichiers du répertoire _mffp-dgpf-ddp/igo2/src_ seront comparés entre les deux branches (car la branche master n'a pas de répertoire projects) lors du pull request, c'est pourquoi il est important de toujours garder les fichiers de _mffp-dgpf-ddp/igo2/src_ à jour avec les fichiers de _mffp-dgpf-ddp/igo2/projects/geo/src_ pendant le développement.
 
 ### 1.2.1 - Transfert des fichiers mergé du répertoire _mffp-dgpf-ddp/igo2/src_ vers le répertoire _mffp-dgpf-ddp/igo2/projects/geo/src_.
 
